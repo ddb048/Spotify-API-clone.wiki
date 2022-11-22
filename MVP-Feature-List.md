@@ -1,4 +1,4 @@
-# New account creation, log-in, log-out, and guest/demo login
+# New account creation, log-in, log-out, and Guest/Demo login
 * Users can sign up, login logout.
 * users can use a demo login to try the site
 
@@ -8,7 +8,7 @@ Artists they've liked, albums they liked, songs they liked.
 #Hosting on Render
 
 #Spotify Features
-## Feature 1: A User can choose a track and listen to it using the music player.
+## Feature 1: A User can choose a Track and listen to it using the music player.
 
 there should be:
 * play/pause conditional button,
@@ -38,7 +38,7 @@ BODY FOOTER:
 *media links
 
 
-##  Feature 3: Playlists
+##  Feature 3: A User can Play, Edit, and Delete Playlists
 A User can READ a Playlist or an Artists songs through albums or tracks to play.
 
 If a user clicks on a playlist:
@@ -89,5 +89,6 @@ BODY:
 - the albums they liked
 - the songs they liked
 
+ *clicking on each redirects to the Playlist, Artist, Album, or Track details Page
 
 
