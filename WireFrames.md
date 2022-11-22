@@ -15,7 +15,7 @@
 ## elipsis dropdown menu
 ![elipsisNexttoLikeHeart](https://user-images.githubusercontent.com/106298312/203414460-ea61d19a-9180-4b87-bb84-c79aec532e68.png)
 
-## recommendations modal
+## recommendations modal - future feature to be implemented with recommendations
 ![recommendationsModal](https://user-images.githubusercontent.com/106298312/203414496-8cffadde-bcbb-4402-89e7-c97ee406e76f.png)
 
 
