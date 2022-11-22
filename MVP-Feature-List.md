@@ -14,12 +14,7 @@ Artists they've liked, albums they liked, songs they liked.
 * logged in users can DELETE tracks from the queue
 * logged in users can VIEW the queue
 
-there should be:
-* play/pause conditional button,
-* next/prev buttons
-* scroll bar displaying location within song and the length
-* repeat song button
-* shuffle queue button
+
 
 ##  Feature 2: Playlists
 * A User can CREATE playlists
@@ -44,6 +39,13 @@ there should be:
 
 ## Bonus Features: Media Player
 * A User can play tracks within Amplify
+
+there should be:
+* play/pause conditional button,
+* next/prev buttons
+* scroll bar displaying location within song and the length
+* repeat song button
+* shuffle queue button
 
 ## Production README
 * brief explanation of Amplify and what it does.
