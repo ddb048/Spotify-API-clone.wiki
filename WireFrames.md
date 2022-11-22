@@ -58,6 +58,36 @@
 * once a track finishes playing, it will go to the bottom of the queue.
 if a user presses the play previous button, it will play the song from the bottom of the queue.
 
+# Details Page
+![Cursor_and_Spotify_–_Housewerk](https://user-images.githubusercontent.com/106298312/203440315-8bfdca85-d478-496d-8a73-e98b09adc732.png)
+* Each Details Page has three components:
+
+## Header
+* image div
+* Info child div contains type of media: Playlist>Artist>Album>Track
+* Name of media child div
+* description child div
+
+## Header on scroll
+* shrinks to hold play button and media title
+
+## Body
+* Top div containing a Play button which, when clicked:
+ * clears the queue
+ * adds the detail information to the queue in the order displayed on the detail page
+ * begins playing the queue
+* Like button if an album or track
+* follow button if an artist
+* ellipsis button for side menu
+
+* table displaying records for the media type
+* if the record is currently playing in the queue, the table number is replaced with a graphic of changing audio bars
+* If the record is currently playing in the queue, the title turns green
+
+## Footer
+* displays developers medialinks
+
+
 
 
 
