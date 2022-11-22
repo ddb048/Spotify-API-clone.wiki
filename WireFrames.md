@@ -45,7 +45,18 @@
 * slider to control volume output
 * full screen for audio playback button
 
+# Queue Page
+![Cursor_and_Spotify_–_Play_Queue_🔊](https://user-images.githubusercontent.com/106298312/203431501-3ad2624d-7e0d-4859-a83d-59800f9a1a1d.png)
 
+* Now Playing Div displays current track being played on media player
+* displays record Image, Name, Artist, title in the middle section and play time at the right side
+
+* Queue main body displays all tracks in order they will be played
+* clear queue button clears full queue of all tracks
+* on right click, a user can delete a single track from the queue.
+* on right click, a user can add a track to the top of the queue.
+* once a track finishes playing, it will go to the bottom of the queue.
+if a user presses the play previous button, it will play the song from the bottom of the queue.
 
 
 
