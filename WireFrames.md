@@ -4,33 +4,33 @@
 ![Sign_upErrorHandlingWireFrame](https://user-images.githubusercontent.com/106298312/203413746-d85954d0-710b-4422-9069-baaf04bea5a8.png)
 
 # LogIn
-*Demo Buttons will be pseudonymned as alternate login methods
-*localStorage to remember User Login Data
+* Demo Buttons will be pseudonymned as alternate login methods
+* localStorage to remember User Login Data
 ![Login_-_Spotify](https://user-images.githubusercontent.com/106298312/203413998-75d7bd5c-bcbd-4f69-8e0f-c151e40bf5c7.png)
 
-#Context Components
-*custom context menu on right click
+# Context Components
+* custom context menu on right click
 ![CustomContextMenuWireframe](https://user-images.githubusercontent.com/106298312/203414140-78208da9-10cc-4ceb-bafe-9f2154669686.png)
 
-*elipsis dropdown menu
+* elipsis dropdown menu
 ![elipsisNexttoLikeHeart](https://user-images.githubusercontent.com/106298312/203414460-ea61d19a-9180-4b87-bb84-c79aec532e68.png)
 
-*recommendations modal
+* recommendations modal
 ![recommendationsModal](https://user-images.githubusercontent.com/106298312/203414496-8cffadde-bcbb-4402-89e7-c97ee406e76f.png)
 
 
-#Main Page
+# Main Page
 ![MainUserInterfaceWireframe](https://user-images.githubusercontent.com/106298312/203414613-73b3d9cc-15b2-4a18-b8b9-096f91a35417.png)
 *absolute lefthand sidebar
  - logo
  - feature menu
  - Current Users playlists
-*absolute footer
- left side has current track information:
+* absolute footer
+## left side has current track information:
  - like button
  - expand to single track detail page button
 
-center playfeature:
+## center playfeature:
  - bottom display bar of song progression
  - time since song started
  - full time of the song
@@ -39,7 +39,7 @@ center playfeature:
  - previous track button
  - next track button
 
-right side
+## right side
 
 
 
