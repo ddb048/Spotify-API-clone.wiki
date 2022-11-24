@@ -1,3 +1,3 @@
 
-<img width="795" alt="spotify_schema_dbdiagram_io" src="https://user-images.githubusercontent.com/106298312/203858288-feac3651-2b6e-4f2b-ae97-d9ef43e3d222.png">
 
+<img width="892" alt="spotify_dbdiagram_io" src="https://user-images.githubusercontent.com/106298312/203859572-d2200707-62cd-4d33-b37c-7abf8fb829fe.png">
