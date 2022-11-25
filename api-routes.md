@@ -13,17 +13,17 @@
 # playlist_tracks
 * POST /api/playlist_items - adds a track to a playlist
 * DELETE /api/playlist_items - removes a track from a playlist
-artists
+# artists
 * GET /api/artists - returns all artists for search use
 * GET /api/artists/:id - single artist's show page
-albums
+# albums
 * GET /api/albums - returns all albums for search use
 * GET /api/albums/:id - single album show page
-tracks
+# tracks
 * GET /api/tracks - returns all tracks for search use
-likes
+# likes
 * POST /api/likes - adds a like to a track
 * DELETE /api/likes - removes a like from a track
-follows
+# follows
 * POST /api/follows - follows an artist
 * DELETE /api/follows - unfollows an artist
